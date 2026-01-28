@@ -55,6 +55,32 @@ pip install -r requirements.txt
 uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
+
+### Запуск Telegram-бота
+
+1. Создайте файл `.env` в корне проекта:
+
+```bash
+BOT_TOKEN=ваш_токен_бота
+DATABASE_URL=postgresql+asyncpg://partner:partner@localhost:5432/partner_m
+ADMIN_PHONE=89047678710
+MANAGER_PHONE=+7999999999
+```
+
+2. Установите зависимости:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+3. Запустите бота:
+
+```bash
+python -m app.bot.main
+```
+
 ### Шаг 5. Проверить, что API работает
 
 ```bash
